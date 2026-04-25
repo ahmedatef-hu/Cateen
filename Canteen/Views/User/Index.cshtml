@@ -1,0 +1,29 @@
+﻿@model List<Canteen.Models.User>
+
+    <h1>All Users</h1>
+    <a asp-action="Create" class="btn btn-primary">Add New User</a>
+
+    <table class="table">
+        <tr>
+        <td>UserId</td>
+        <td>Name</td>
+        <td>Email</td>
+        <td>Role</td>
+        <td>Actions</td>
+        </tr>
+        <tbody>
+        @foreach(var u in Model)
+        {
+            <tr>
+                <td>@u.UserId</td>
+                <td>@u.Name</td>
+                <td>@u.Email</td>
+                <td>@u.Role</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@u.UserId" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@u.UserId" class="btn btn-warning">Delet</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>

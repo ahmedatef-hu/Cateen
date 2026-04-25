@@ -1,0 +1,39 @@
+﻿@model List<Canteen.View_Models.OrderVM>
+
+    <h1>All Staffs</h1>
+    <a asp-action="Create" class="btn btn-primary">Add New Item</a>
+
+    <table class="table">
+        <tr>
+        <td>OrderId</td>
+        <td>FoodItemId</td>
+        <td>UserName</td>
+        <td>StaffName</td>
+        <td>FoodItemName</td>
+        <td>Status</td>
+        <td>TotalPrice</td>
+        <td>Actions</td>
+        </tr>
+        <tbody>
+        @foreach(var u in Model)
+        {
+            <tr>
+                <td>@u.OrderId</td>
+                <td>@u.FoodItemId</td>
+                <td>@u.UserName</td>
+                <td>@u.StaffName</td>
+                <td>@u.FoodItemName</td>
+                <td>@u.Status</td>
+                <td>@u.TotalPrice</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@u.OrderId" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@u.OrderId" class="btn btn-danger">Delete</a>
+                    @if (u.Status != "Completed")
+                    {
+                        <a asp-action="com" asp-route-id="@u.OrderId" class="btn btn-success">Complete</a>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>

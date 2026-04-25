@@ -1,0 +1,33 @@
+﻿@model List<Canteen.View_Models.StaffVM>
+
+    <h1>All Staffs</h1>
+    <a asp-action="Create" class="btn btn-primary">Add New Staff</a>
+
+    <table class="table">
+        <tr>
+        <td>StaffId</td>
+        <td>UserName</td>
+        <td>Name</td>
+        <td>JobTitle</td>
+        <td>Status</td>
+        <td>Phone</td>
+        <td>Actions</td>
+        </tr>
+        <tbody>
+        @foreach(var u in Model)
+        {
+            <tr>
+                <td>@u.StaffId</td>
+                <td>@u.UserName</td>
+                <td>@u.Name</td>
+                <td>@u.JobTitle</td>
+                <td>@u.Status</td>
+                <td>@u.Phone</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@u.StaffId" class="btn btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@u.StaffId" class="btn btn-warning">Delet</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>

@@ -1,0 +1,36 @@
+﻿@model Canteen.View_Models.StaffVM
+
+<h1>Add User</h1>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label>Phone</label>
+        <input asp-for="Phone" />
+    </div>
+    <div>
+        <label>Status</label>
+        <select asp-for="Status" class="form-control">
+            <option>Available</option>
+            <option>Busy</option>
+        </select>
+    </div>
+    <div>
+        <label>JobTitle</label>
+        <select asp-for="JobTitle" class="form-control">
+            <option>Server</option>
+            <option>Cashier</option>
+            <option>Chef</option>
+        </select>
+    </div>
+    <div>
+        <label>User</label>
+        <select asp-for="UserId" asp-items="Model.users" class="form-control">
+        </select>
+    </div>
+    <button class="btn btn-primary">Add</button>
+
+</form>

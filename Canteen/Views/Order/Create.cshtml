@@ -1,0 +1,38 @@
+﻿@model Canteen.View_Models.OrderVM
+
+<h1>Add User</h1>
+
+<form asp-action="Create" method="post">
+    
+    <div>
+        <label>OrderDateTime</label>
+        <input asp-for="OrderDateTime" type="date"/>
+    </div>
+    <div>
+        <label>fooditems</label>
+        <select asp-for="FoodItemId" asp-items="Model.fooditems" class="form-control">
+        </select>
+    </div>
+    <div>
+        <label>Status</label>
+        <select asp-for="Status" class="form-control">
+            <option>Requested</option>
+            <option>Preparing</option>
+            <option>Ready</option>
+            <option>Completed</option>
+            <option>Cancelled</option>
+        </select>
+    </div>
+    <div>
+        <label>User</label>
+        <select asp-for="UserId" asp-items="Model.users" class="form-control">
+        </select>
+    </div>
+    <div>
+        <label>staffs</label>
+        <select asp-for="StaffId" asp-items="Model.staffs" class="form-control">
+        </select>
+    </div>
+    <button class="btn btn-primary">Add</button>
+
+</form>

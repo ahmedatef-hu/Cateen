@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Canteen", "Canteen\Canteen.csproj", "{615B18E5-92A6-4718-94A3-DCC0A4F47020}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{615B18E5-92A6-4718-94A3-DCC0A4F47020}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{615B18E5-92A6-4718-94A3-DCC0A4F47020}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{615B18E5-92A6-4718-94A3-DCC0A4F47020}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{615B18E5-92A6-4718-94A3-DCC0A4F47020}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E53BD42-C051-4550-BF35-DA8AA3BC55E4}
+	EndGlobalSection
+EndGlobal
